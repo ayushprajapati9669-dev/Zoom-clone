@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+      box-sizing: border-box;
+}
+
+.apna-landing {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      isolation: isolate;
+      background: #030304;
+      color: #f8f8fb;
+      font-family: 'Inter', sans-serif;
+      padding: 0 3.1%;
+}
+
+.apna-landing::before,
+.apna-landing::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      border-radius: 50%;
+      filter: blur(1px);
+}
+
+.apna-landing::before {
+      width: 830px;
+      height: 510px;
+      top: -330px;
+      right: 9%;
+      transform: rotate(-28deg);
+      background: radial-gradient(ellipse at center,
+                  #5e4b94 0%,
+                  #2b2446 48%,
+                  #08080e 73%,
+                  transparent 74%);
+      opacity: 0.95;
+}
+
+.apna-landing::after {
+      width: 900px;
+      height: 490px;
+      left: -2%;
+      bottom: 5%;
+      transform: rotate(18deg);
+      background: radial-gradient(ellipse at center,
+                  #11111d 0%,
+                  #090910 58%,
+                  #242033 59%,
+                  #09090f 60%,
+                  transparent 61%);
+      opacity: 0.9;
+}
+
+/* Navbar */
+
+.apna-nav {
+      min-height: 98px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      position: relative;
+      z-index: 2;
+}
+
+.apna-brand {
+      color: #fafafa;
+      font-size: clamp(22px, 2.25vw, 30px);
+      font-weight: 800;
+      letter-spacing: -1.2px;
+      white-space: nowrap;
+}
+
+.apna-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+}
+
+.apna-nav-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      color: #f7f5fb;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.25s ease;
+}
+
+.apna-nav-link:hover {
+      color: #ffffff;
+      background: rgba(241, 139, 61, 0.12);
+      border-color: #f18b3d;
+      box-shadow: 0 0 18px rgba(241, 139, 61, 0.12);
+      transform: translateY(-2px);
+}
+
+.apna-nav-link:active {
+      transform: translateY(0);
+}
+
+.apna-nav-link:focus-visible {
+      outline: 2px solid #f18b3d;
+      outline-offset: 3px;
+}
+
+.apna-login,
+.apna-start {
+      border: 1px solid #b86b08;
+      border-radius: 5px;
+      background: linear-gradient(180deg, #f39a12, #dc7900);
+      color: #fff;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 0 0 1px rgba(255, 178, 47, 0.12);
+}
+
+.apna-login {
+      min-width: 116px;
+      padding: 8px 22px;
+}
+
+/* Hero Section */
+
+.apna-hero {
+      min-height: calc(100vh - 98px);
+      display: grid;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      align-items: center;
+      gap: 16px;
+      padding: 0 0 35px;
+}
+
+.apna-copy {
+      position: relative;
+      z-index: 1;
+      margin-top: -5px;
+      max-width: 520px;
+}
+
+.apna-heading {
+      margin: 0 0 14px;
+      color: #fbfafc;
+      font-size: clamp(34px, 4vw, 43px);
+      line-height: 1.42;
+      letter-spacing: -1.5px;
+      font-weight: 750;
+}
+
+.apna-heading-accent {
+      color: #f18b3d;
+}
+
+.apna-subtitle {
+      margin: 0 0 35px;
+      color: #c5c3ca;
+      font-size: clamp(16px, 1.8vw, 20px);
+      line-height: 1.6;
+      font-weight: 400;
+}
+
+.apna-start {
+      padding: 8px 13px;
+      min-width: 114px;
+}
+
+/* Phone Mockups */
+
+.apna-visual {
+      min-height: 520px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1200px;
+}
+
+.apna-phone {
+      position: absolute;
+      width: clamp(205px, 23vw, 285px);
+      height: clamp(405px, 44vw, 475px);
+      border: 5px solid #17171c;
+      border-radius: 28px;
+      padding: 8px;
+      overflow: hidden;
+      background: #15151a;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55);
+}
+
+.apna-phone-left {
+      z-index: 2;
+      left: 12%;
+      top: 11%;
+      transform: rotate(-11deg);
+      border-color: #111b25;
+      outline: 2px solid #2676ad;
+      outline-offset: -1px;
+}
+
+.apna-phone-right {
+      z-index: 1;
+      right: 8%;
+      top: 16%;
+      transform: rotate(9deg);
+}
+
+.apna-phone-image {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      border-radius: 19px;
+      background: linear-gradient(155deg,
+                  #e9d5b4,
+                  #9b8777 52%,
+                  #393b3e);
+}
+
+.apna-phone-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+}
+
+.apna-phone-left .apna-phone-image img {
+      object-position: 50% 42%;
+}
+
+.apna-phone-right .apna-phone-image img {
+      object-position: 50% 50%;
+}
+
+/* Phone Notch */
+
+.apna-notch {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 42%;
+      height: 17px;
+      background: #050506;
+      border-radius: 0 0 13px 13px;
+      z-index: 3;
+}
+
+/* Caller Name */
+
+.apna-person-label {
+      position: absolute;
+      z-index: 2;
+      top: 16%;
+      left: 12%;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #fff;
+      text-shadow: 0 1px 5px #333;
+      font-size: 12px;
+}
+
+.apna-avatar {
+      display: grid;
+      place-items: center;
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      background: #d8c1a7;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+}
+
+.apna-person-label small {
+      display: block;
+      font-size: 9px;
+      opacity: 0.85;
+}
+
+/* Call Controls */
+
+.apna-call-controls {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 2;
+      padding: 14px 9px 18px;
+      background: linear-gradient(180deg,
+                  rgba(38, 40, 42, 0.88),
+                  rgba(42, 44, 46, 0.98));
+      color: white;
+}
+
+.apna-control-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 4px;
+      margin-bottom: 12px;
+}
+
+.apna-control {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      color: #fff;
+      font-size: 8px;
+      min-width: 35px;
+}
+
+.apna-control-icon {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #55585b;
+      font-size: 15px;
+}
+
+.apna-control-icon.end {
+      background: #ed514e;
+      font-size: 17px;
+}
+
+.apna-pill-row {
+      display: flex;
+      justify-content: space-around;
+      gap: 6px;
+}
+
+.apna-pill {
+      background: #5b5e60;
+      border-radius: 20px;
+      padding: 7px 8px;
+      font-size: 8px;
+      white-space: nowrap;
+}
+
+.apna-home-indicator {
+      position: absolute;
+      bottom: 6px;
+      left: 36%;
+      width: 28%;
+      height: 3px;
+      border-radius: 5px;
+      background: #fff;
+      z-index: 3;
+}
+
+/* Large Screens */
+
+@media (min-width: 1300px) {
+      .apna-landing {
+            padding-left: 4%;
+            padding-right: 4%;
+      }
+
+      .apna-visual {
+            transform: scale(1.04);
+      }
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+      .apna-landing {
+            padding: 0 5%;
+      }
+
+      .apna-nav {
+            min-height: 82px;
+      }
+
+      .apna-nav-links {
+            gap: 15px;
+      }
+
+      .apna-nav-link,
+      .apna-login {
+            font-size: 13px;
+      }
+
+      .apna-login {
+            min-width: 88px;
+            padding: 8px 15px;
+      }
+
+      .apna-hero {
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            min-height: calc(100vh - 82px);
+      }
+
+      .apna-visual {
+            min-height: 450px;
+      }
+
+      .apna-phone-left {
+            left: 3%;
+      }
+
+      .apna-phone-right {
+            right: 0;
+      }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+      .apna-landing {
+            min-height: 100vh;
+            padding: 0 22px 30px;
+      }
+
+      .apna-nav {
+            min-height: 76px;
+            flex-wrap: wrap;
+            padding: 18px 0;
+            gap: 16px;
+      }
+
+      .apna-brand {
+            font-size: 23px;
+      }
+
+      .apna-nav-links {
+            gap: 12px;
+      }
+
+      .apna-nav-link {
+            font-size: 12px;
+      }
+
+      .apna-login {
+            min-width: auto;
+            padding: 7px 12px;
+            font-size: 12px;
+      }
+
+      .apna-hero {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 8px;
+            padding-top: 42px;
+      }
+
+      .apna-copy {
+            margin-top: 0;
+      }
+
+      .apna-heading {
+            font-size: clamp(34px, 9vw, 43px);
+            line-height: 1.25;
+      }
+
+      .apna-subtitle {
+            font-size: 16px;
+            margin-bottom: 22px;
+      }
+
+      .apna-visual {
+            min-height: 430px;
+            width: 100%;
+            margin-top: 8px;
+      }
+
+      .apna-phone {
+            width: min(48vw, 220px);
+            height: 375px;
+      }
+
+      .apna-phone-left {
+            left: 7%;
+            top: 6%;
+      }
+
+      .apna-phone-right {
+            right: 6%;
+            top: 13%;
+      }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 390px) {
+      .apna-nav {
+            align-items: flex-start;
+      }
+
+      .apna-nav-links {
+            width: 100%;
+            justify-content: flex-end;
+      }
+
+      .apna-visual {
+            min-height: 370px;
+      }
+
+      .apna-phone {
+            height: 325px;
+      }
+}
